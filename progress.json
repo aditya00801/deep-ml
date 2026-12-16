@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:18:36.101Z",
+  "generated_at": "2026-12-16T10:02:29.145Z",
   "items": {
     "problem:1901": {
       "kind": "problem",
@@ -274,6 +274,19 @@
       "path": "math/0516-maml-as-empirical-bayes-with-an-implicit-gaussian-prior",
       "first_solved_at": "2026-12-15T16:18:35.991Z",
       "last_pushed_at": "2026-12-15T16:18:35.991Z"
+    },
+    "problem:302": {
+      "kind": "problem",
+      "id": "302",
+      "title": "Diffusion Reconstruction Loss",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/302",
+      "path": "problems/0302-diffusion-reconstruction-loss",
+      "first_solved_at": "2026-12-16T10:02:29.222Z",
+      "last_pushed_at": "2026-12-16T10:02:29.222Z",
+      "language": "python",
+      "lines": 18
     }
   }
 }
