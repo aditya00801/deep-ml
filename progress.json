@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:02:23.018Z",
+  "generated_at": "2026-12-16T21:03:54.081Z",
   "items": {
     "problem:1901": {
       "kind": "problem",
@@ -285,6 +285,19 @@
       "path": "problems/0302-diffusion-reconstruction-loss",
       "first_solved_at": "2026-12-16T10:02:29.222Z",
       "last_pushed_at": "2026-12-16T21:02:22.704Z",
+      "language": "python",
+      "lines": 18
+    },
+    "problem:1242": {
+      "kind": "problem",
+      "id": "1242",
+      "title": "Pure-Python String Parsing and Tokenizing",
+      "difficulty": "medium",
+      "category": "Algorithms",
+      "url": "https://www.deep-ml.com/problems/1242",
+      "path": "problems/1242-pure-python-string-parsing-and-tokenizing",
+      "first_solved_at": "2026-12-16T21:03:53.424Z",
+      "last_pushed_at": "2026-12-16T21:03:53.424Z",
       "language": "python",
       "lines": 18
     }
