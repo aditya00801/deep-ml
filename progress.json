@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:03:54.081Z",
+  "generated_at": "2026-12-16T21:04:55.464Z",
   "items": {
     "problem:1901": {
       "kind": "problem",
@@ -300,6 +300,19 @@
       "last_pushed_at": "2026-12-16T21:03:53.424Z",
       "language": "python",
       "lines": 18
+    },
+    "problem:187": {
+      "kind": "problem",
+      "id": "187",
+      "title": "Build a Simple ETL Pipeline (MLOps)",
+      "difficulty": "medium",
+      "category": "MLOps",
+      "url": "https://www.deep-ml.com/problems/187",
+      "path": "problems/0187-build-a-simple-etl-pipeline-mlops",
+      "first_solved_at": "2026-12-16T21:04:55.111Z",
+      "last_pushed_at": "2026-12-16T21:04:55.111Z",
+      "language": "python",
+      "lines": 40
     }
   }
 }
