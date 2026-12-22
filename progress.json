@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:54:38.533Z",
+  "generated_at": "2026-12-22T12:32:07.297Z",
   "items": {
     "problem:1901": {
       "kind": "problem",
@@ -324,6 +324,19 @@
       "path": "math/0481-inverting-a-classifier-the-langevin-update-under-a-gaussian-prior",
       "first_solved_at": "2026-12-19T21:54:37.670Z",
       "last_pushed_at": "2026-12-19T21:54:37.670Z"
+    },
+    "lab:83139444-71ac-4336-b380-eb36f8427753": {
+      "kind": "lab",
+      "id": "83139444-71ac-4336-b380-eb36f8427753",
+      "title": "Fastest CPU GEMM",
+      "difficulty": "hard",
+      "category": "Compilers",
+      "url": "https://www.deep-ml.com/labs/83139444-71ac-4336-b380-eb36f8427753",
+      "path": "labs/83139444-71ac-4336-b380-eb36f8427753-fastest-cpu-gemm",
+      "first_solved_at": "2026-12-22T12:32:06.651Z",
+      "last_pushed_at": "2026-12-22T12:32:06.651Z",
+      "language": "python",
+      "lines": 577
     }
   }
 }

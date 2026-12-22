@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**26** solved · 17 problems · 1 labs · 7 math · 1 intuition
+**27** solved · 17 problems · 2 labs · 7 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -35,6 +35,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Design Your Own Activation Function](https://www.deep-ml.com/labs/9) | easy | 2026-11-23 | [solution](labs/0009-design-your-own-activation-function) |
+| [Fastest CPU GEMM](https://www.deep-ml.com/labs/83139444-71ac-4336-b380-eb36f8427753) | hard | 2026-12-22 | [solution](labs/83139444-71ac-4336-b380-eb36f8427753-fastest-cpu-gemm) |
 
 ## Math
 
