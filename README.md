@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**29** solved · 17 problems · 2 labs · 7 math · 3 intuition
+**30** solved · 17 problems · 2 labs · 8 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -44,6 +44,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Derivatives and Gradients](https://www.deep-ml.com/math-problems/1) | easy | 2026-12-12 | [solution](math/0001-derivatives-and-gradients) |
 | [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-11-21 | [solution](math/0030-ml-workflow-basics) |
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-12-13 | [solution](math/0007-vector-operations) |
+| [Attention Sinks as an Extra Softmax Logit](https://www.deep-ml.com/math-problems/338) | medium | 2026-12-23 | [solution](math/0338-attention-sinks-as-an-extra-softmax-logit) |
 | [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-12-12 | [solution](math/0010-matrix-multiplication) |
 | [Softmax and Cross-Entropy](https://www.deep-ml.com/math-problems/32) | medium | 2026-11-23 | [solution](math/0032-softmax-and-cross-entropy) |
 | [Inverting a Classifier: the Langevin Update under a Gaussian Prior](https://www.deep-ml.com/math-problems/481) | hard | 2026-12-19 | [solution](math/0481-inverting-a-classifier-the-langevin-update-under-a-gaussian-prior) |

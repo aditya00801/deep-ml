@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:56:07.722Z",
+  "generated_at": "2026-12-23T18:09:19.852Z",
   "items": {
     "problem:1901": {
       "kind": "problem",
@@ -363,6 +363,17 @@
       "last_pushed_at": "2026-12-22T18:56:07.497Z",
       "language": "python",
       "lines": 13
+    },
+    "math:338": {
+      "kind": "math",
+      "id": "338",
+      "title": "Attention Sinks as an Extra Softmax Logit",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/338",
+      "path": "math/0338-attention-sinks-as-an-extra-softmax-logit",
+      "first_solved_at": "2026-12-23T18:09:19.078Z",
+      "last_pushed_at": "2026-12-23T18:09:19.078Z"
     }
   }
 }
