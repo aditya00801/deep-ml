@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**30** solved · 17 problems · 2 labs · 8 math · 3 intuition
+**31** solved · 17 problems · 2 labs · 8 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -54,6 +54,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [At least one right](https://www.deep-ml.com/intuition/at-least-one-right) | easy | 2026-12-28 | [solution](intuition/at-least-one-right-at-least-one-right) |
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-22 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
 | [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-12-22 | [solution](intuition/line-of-best-fit-through-the-cloud) |
 | [Zoom in](https://www.deep-ml.com/intuition/zoom-in) | easy | 2026-12-12 | [solution](intuition/zoom-in-zoom-in) |

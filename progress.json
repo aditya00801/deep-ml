@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:09:19.852Z",
+  "generated_at": "2026-12-28T23:20:15.797Z",
   "items": {
     "problem:1901": {
       "kind": "problem",
@@ -374,6 +374,19 @@
       "path": "math/0338-attention-sinks-as-an-extra-softmax-logit",
       "first_solved_at": "2026-12-23T18:09:19.078Z",
       "last_pushed_at": "2026-12-23T18:09:19.078Z"
+    },
+    "intuition:at-least-one-right": {
+      "kind": "intuition",
+      "id": "at-least-one-right",
+      "title": "At least one right",
+      "difficulty": "easy",
+      "category": "Is it real?",
+      "url": "https://www.deep-ml.com/intuition/at-least-one-right",
+      "path": "intuition/at-least-one-right-at-least-one-right",
+      "first_solved_at": "2026-12-28T23:20:16.817Z",
+      "last_pushed_at": "2026-12-28T23:20:16.817Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
