@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:20:15.797Z",
+  "generated_at": "2026-12-30T15:24:40.410Z",
   "items": {
     "problem:1901": {
       "kind": "problem",
@@ -387,6 +387,19 @@
       "last_pushed_at": "2026-12-28T23:20:16.817Z",
       "language": "python",
       "lines": 8
+    },
+    "lab:33": {
+      "kind": "lab",
+      "id": "33",
+      "title": "Tinygrad: Implement Your Own Gradient Descent Training Step",
+      "difficulty": "medium",
+      "category": "Tinygrad Fundamentals",
+      "url": "https://www.deep-ml.com/labs/33",
+      "path": "labs/0033-tinygrad-implement-your-own-gradient-descent-training-step",
+      "first_solved_at": "2026-12-30T15:24:35.418Z",
+      "last_pushed_at": "2026-12-30T15:24:35.418Z",
+      "language": "python",
+      "lines": 30
     }
   }
 }
