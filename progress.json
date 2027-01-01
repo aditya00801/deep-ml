@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:03:47.503Z",
+  "generated_at": "2027-01-01T17:21:13.555Z",
   "items": {
     "problem:1901": {
       "kind": "problem",
@@ -411,6 +411,19 @@
       "path": "math/0034-least-squares-and-the-normal-equations",
       "first_solved_at": "2026-12-31T18:03:46.959Z",
       "last_pushed_at": "2026-12-31T18:03:46.959Z"
+    },
+    "intuition:average-growth": {
+      "kind": "intuition",
+      "id": "average-growth",
+      "title": "Average growth",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/average-growth",
+      "path": "intuition/average-growth-average-growth",
+      "first_solved_at": "2027-01-01T17:21:13.294Z",
+      "last_pushed_at": "2027-01-01T17:21:13.294Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }
